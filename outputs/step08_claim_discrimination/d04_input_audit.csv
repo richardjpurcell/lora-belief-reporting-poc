@@ -1,0 +1,10 @@
+run,valid_records,parser_rejects,rxa_duplicate_records,rxb_duplicate_records,rxc_duplicate_records
+040,5272,0,0,0,0
+041,4845,1,0,0,0
+042,4998,0,0,0,0
+043,4968,1,0,0,0
+044,4946,0,0,0,0
+045,4983,1,0,0,0
+046,4173,2,0,0,0
+047,4121,0,0,0,0
+048,3797,0,0,0,0

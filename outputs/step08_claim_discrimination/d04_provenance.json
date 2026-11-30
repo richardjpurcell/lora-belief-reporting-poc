@@ -1,0 +1,21 @@
+{
+  "execution_git_head": "90e249854f43af760df52247c62c4d19f0a2486d",
+  "d03_commit_reference": "90e2498",
+  "python": "3.11.15",
+  "pandas": "3.0.3",
+  "protocol_sha256": "1e883f57d8e3ecda0a0fca68e84f34f5b294c33f60fb4215559ad354c50dd2ec",
+  "script_sha256": "7ff02849278bfaf68423c4194ecee61a699c854130e18ada02a19a7c99057590",
+  "d01_module_sha256": "64a0aa71609714349d50cbf1d246273ad618a30fefe798174e812897b17b0625",
+  "d02_module_sha256": "0074ef97b643bd13a313bb5ca50eee770153ed7ba0d78d941f146bffc88b1b4c",
+  "input_sha256": {
+    "d01_provenance.json": "6a23b1547e1502dd230027ae580ee4c22ad5f003087ca501dd8aeaadb91835d9",
+    "d01_window_sensitivity.csv": "a6c0b0c1f93a4b6e190ed273993a1cfa329dca13d6bbba06676126f441a479df",
+    "d01_per_transmitter.csv": "b1d17bac3b449a6a0b3f90c04a2ef4c5481d0bbef6ccb87ff0798212c4fe8082",
+    "d01_sequence_bounds.csv": "1c10c6e6f784955c36e205f74052edbe6fd0e53270d3a3593be8b4f8cc76d5e1",
+    "d03_provenance.json": "36b1ba2e20b29fdbc1c96828eae1eb17ff23f7c4b64684e71c802487f522c3f8"
+  },
+  "original_input_hashes_verified": 50,
+  "reference": "nominal full SEND cycle; observed union conditioned on source counts; per-window observed union sequence envelope (not actual transmitted set)",
+  "label_conflicts": "undefined affected field summary; no arbitrary label selection",
+  "undefined": "blank CSV cell"
+}

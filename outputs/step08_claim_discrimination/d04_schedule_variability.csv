@@ -1,0 +1,13 @@
+tx,send_slots,event_distinct,usefulness_distinct,priority_distinct,stale_after_distinct,region_distinct,policy_distinct,schedule_slot_distinct
+TXA,64,2,8,8,1,8,1,64
+TXB,32,2,4,4,1,4,1,32
+TXC,16,2,2,2,1,2,1,16
+TXD,8,2,1,1,1,1,1,8
+TXE,32,2,4,4,1,4,1,32
+TXF,16,2,2,2,1,2,1,16
+TXG,8,2,1,1,1,1,1,8
+TXH,4,2,1,1,1,1,1,4
+TXI,16,2,2,2,1,2,1,16
+TXJ,8,2,1,1,1,1,1,8
+TXK,32,2,4,4,1,4,1,32
+TXL,4,2,1,1,1,1,1,4
