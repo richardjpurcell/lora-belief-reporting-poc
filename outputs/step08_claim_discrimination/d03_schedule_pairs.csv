@@ -1,0 +1,11 @@
+send_slots,tx_a,tx_b,identical_send_slots,shared_send_slots
+32,TXB,TXE,True,32
+32,TXB,TXK,True,32
+32,TXE,TXK,True,32
+16,TXC,TXF,True,16
+16,TXC,TXI,True,16
+16,TXF,TXI,True,16
+8,TXD,TXG,True,8
+8,TXD,TXJ,True,8
+8,TXG,TXJ,True,8
+4,TXH,TXL,True,4

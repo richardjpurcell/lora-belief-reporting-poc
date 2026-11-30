@@ -1,0 +1,19 @@
+{
+  "d02_commit_reference": "0bfc103",
+  "execution_git_head": "0bfc103738795139afbff3b6324cbbfc2c028ea0",
+  "python": "3.11.15",
+  "script_sha256": "a5ae73bb98c6639496c33d8a39551a9fd596d940cbe15eccd87324956ba11db9",
+  "d02_module_sha256": "0074ef97b643bd13a313bb5ca50eee770153ed7ba0d78d941f146bffc88b1b4c",
+  "protocol_sha256": "1e883f57d8e3ecda0a0fca68e84f34f5b294c33f60fb4215559ad354c50dd2ec",
+  "manifest_sha256": "aefd90469142eb4b0030de645d4eb9c1b00be58430eff8a856042b18f005edd7",
+  "input_sha256": {
+    "d01_per_transmitter.csv": "b1d17bac3b449a6a0b3f90c04a2ef4c5481d0bbef6ccb87ff0798212c4fe8082",
+    "d01_provenance.json": "6a23b1547e1502dd230027ae580ee4c22ad5f003087ca501dd8aeaadb91835d9",
+    "d01_window_sensitivity.csv": "a6c0b0c1f93a4b6e190ed273993a1cfa329dca13d6bbba06676126f441a479df",
+    "d02_source_details.csv": "6eead3a2aed8450063701904527d78709dc9b671975ec5ce80f0555bda154c13",
+    "d02_reporting_composition.csv": "bc3554c2ea60e406acd6bba9393b0c0646c3fbe99a25c76cf9a68522468508af",
+    "d02_provenance.json": "f055cb96e3716554289294359ea06281a868c87e3eb9e8887dfa87d4e519d36a"
+  },
+  "original_input_hashes_verified": 50,
+  "interpretation": "nominal equal-rate strata; union fractions conditional on observed identities; no causal controls or transmission denominators"
+}
