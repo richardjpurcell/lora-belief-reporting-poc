@@ -1,0 +1,17 @@
+{
+  "d01_commit_reference": "fd004eb",
+  "execution_git_head": "8ad6b1ef4a4c2301c5f68101df2b2fdbed91d01d",
+  "python": "3.11.15",
+  "script_sha256": "0074ef97b643bd13a313bb5ca50eee770153ed7ba0d78d941f146bffc88b1b4c",
+  "protocol_sha256": "1e883f57d8e3ecda0a0fca68e84f34f5b294c33f60fb4215559ad354c50dd2ec",
+  "manifest_sha256": "aefd90469142eb4b0030de645d4eb9c1b00be58430eff8a856042b18f005edd7",
+  "d01_input_sha256": {
+    "d01_per_transmitter.csv": "b1d17bac3b449a6a0b3f90c04a2ef4c5481d0bbef6ccb87ff0798212c4fe8082",
+    "d01_window_sensitivity.csv": "a6c0b0c1f93a4b6e190ed273993a1cfa329dca13d6bbba06676126f441a479df",
+    "d01_provenance.json": "6a23b1547e1502dd230027ae580ee4c22ad5f003087ca501dd8aeaadb91835d9"
+  },
+  "d01_original_input_hashes_verified": 50,
+  "target": "nominal full-period SEND proportions, not actual transmitted set",
+  "undefined": "blank CSV cell",
+  "pair_rule": "strict greater count and greater nominal source TV; ties excluded; descriptive, not independent trials"
+}
