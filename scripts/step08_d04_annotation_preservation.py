@@ -81,7 +81,7 @@ def run_analysis(repo,indir,out):
     # Confirm earlier derived-file hashes using locally generated provenance, not a foreign runtime hash.
     d3=json.loads((indir/'d03_provenance.json').read_text())
     for name,h in d3['input_sha256'].items(): d1.require(d1.sha(indir/name)==h,f'D03 input changed: {name}')
-    spec=importlib.util.spec_from_file_location('original_parser',repo/'scripts/parse_receiver_log.py'); parser=importlib.util.module_from_spec(spec); 
+    spec=importlib.util.spec_from_file_location('original_parser',repo/'scripts/parse_receiver_log.py'); parser=importlib.util.module_from_spec(spec);
     old_bytecode=sys.dont_write_bytecode
     try:
         sys.dont_write_bytecode=True
