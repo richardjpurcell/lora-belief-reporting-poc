@@ -1,0 +1,7 @@
+window,primary_or_trim,all_runs_nonempty,txh_rxb_absent_all_B,txk_ratio_rxb_lower_all_C,all_C_agreement_below_all_A_B,min_B_agreement_pct
+W0,True,True,True,True,True,96.31391200951248
+W1,True,True,True,True,True,96.42857142857143
+W2,True,True,True,True,True,96.4649898028552
+W3,True,True,True,True,True,96.47829647829649
+W4,False,True,True,True,True,96.31391200951248
+SEQ,False,True,True,True,True,96.31391200951248
